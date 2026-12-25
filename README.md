@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/khushi-saini-23/DSA-LeetCode/tree/master/0148-sort-list) |
 | [0189-rotate-array](https://github.com/khushi-saini-23/DSA-LeetCode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/khushi-saini-23/DSA-LeetCode/tree/master/0202-happy-number) |
+| [0234-palindrome-linked-list](https://github.com/khushi-saini-23/DSA-LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/khushi-saini-23/DSA-LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/khushi-saini-23/DSA-LeetCode/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/khushi-saini-23/DSA-LeetCode/tree/master/0541-reverse-string-ii) |
@@ -400,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/khushi-saini-23/DSA-LeetCode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/khushi-saini-23/DSA-LeetCode/tree/master/0206-reverse-linked-list) |
 | [0233-number-of-digit-one](https://github.com/khushi-saini-23/DSA-LeetCode/tree/master/0233-number-of-digit-one) |
+| [0234-palindrome-linked-list](https://github.com/khushi-saini-23/DSA-LeetCode/tree/master/0234-palindrome-linked-list) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -434,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/khushi-saini-23/DSA-LeetCode/tree/master/0141-linked-list-cycle) |
 | [0148-sort-list](https://github.com/khushi-saini-23/DSA-LeetCode/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/khushi-saini-23/DSA-LeetCode/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/khushi-saini-23/DSA-LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/khushi-saini-23/DSA-LeetCode/tree/master/0237-delete-node-in-a-linked-list) |
 ## Backtracking
 |  |
@@ -443,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/khushi-saini-23/DSA-LeetCode/tree/master/0020-valid-parentheses) |
+| [0234-palindrome-linked-list](https://github.com/khushi-saini-23/DSA-LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/khushi-saini-23/DSA-LeetCode/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/khushi-saini-23/DSA-LeetCode/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/khushi-saini-23/DSA-LeetCode/tree/master/0844-backspace-string-compare) |
