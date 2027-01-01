@@ -1,18 +1,11 @@
 class Solution {
     public int maxSubArray(int[] nums) {
-      int left=0;
-      int right=0;
-      int max=nums[0];
-      int sum=0;
-      while(right<nums.length){
-        sum+=nums[right];
-        max=Math.max(max,sum);
-        if(sum<0){
-            sum=0;
-            left=right+1;
+        int max=nums[0];
+        int ans=nums[0];
+        for(int i=1;i<nums.length;i++){
+            max=Math.max(nums[i],max+nums[i]);
+            ans=Math.max(ans,max);
         }
-        right++;
-      }
-      return max;  
+        return ans;
     }
 }
